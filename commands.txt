@@ -1,0 +1,35 @@
+# downlod image from Dockerhub and run container
+docker run hello-world 
+
+#show running container proccess
+docker ps
+
+#show all container in details
+docker ps -a
+
+#show docker images
+docker images
+
+#stop running container 
+docker stop contain.id
+
+#enter in ubuntu
+docker run it-ubuntu
+
+#exit from ubuntu
+exit
+
+#delete container
+docker rm container.id
+
+#delete image
+docker rmi image.id
+
+#container run proccess from image
+docker run nginx
+
+#container run in background from -d
+docker run -d nginx
+
+#ports mapping
+docker run -d -p 8080:80 nginx
